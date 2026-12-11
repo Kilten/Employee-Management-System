@@ -1,16 +1,80 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive Employee Management System built using React.js, HTML, CSS, and JavaScript. This application helps users manage employee records with simple CRUD operations.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new employees
+- View all employee details
+- Update employee information
+- Delete employee records
+- Search employees
+- Store employee data using Local Storage
+- Responsive user interface
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Bootstrap Icons
+- React Router DOM
+- Local Storage
 
-## Expanding the Oxlint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+myapp/
+├── public/
+├── src/
+│   ├── Componentes/
+│   ├── Pages/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## ⚙️ Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Kilten/Employee-Management-System.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd Employee-Management-System
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 🌐 Live Demo
+
+[View Employee Management System](https://sk-ems-dashboard.netlify.app/)
+
+## 👨‍💻 Developer
+
+**Sathish Kumar**
+
+- GitHub: https://github.com/Kilten
+
+---
+
+If you find this project useful, feel free to explore the repository!
