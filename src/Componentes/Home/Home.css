@@ -1,0 +1,57 @@
+.emp-card{
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(90deg, #1e3a8a, #6d28d9);
+    color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    text-align: center;
+}
+
+.emp-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+.emp-card i{
+    display: block;
+    font-size: 50px;
+    margin-top: 70px;
+}
+
+
+#card-container{
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 50px;
+    padding: 20px;
+    margin-top: 120px;
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+    .emp-card{
+        width: 350px;
+        height: 100px;
+        margin-top: 30px;
+        text-align: center;
+        margin-left: -70px;
+        border-radius: 50px;
+        border: 1px solid wheat;
+    }
+
+    .emp-card i{
+        margin-top:12px;
+        font-size: 35px;
+    }
+
+    #card-container{
+        display: block;
+        margin-top: 80px;
+        margin-left: 70px;
+    }
+}

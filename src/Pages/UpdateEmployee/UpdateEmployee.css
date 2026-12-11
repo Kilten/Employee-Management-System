@@ -1,0 +1,138 @@
+.upd-container{
+    width: 800px;
+    height: 610px;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 350px;
+    margin-top: -45px;
+}
+
+.upd-container #upd-1 p{
+    color: gray;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.upd-container #upd-1 input{
+    width: 85%;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 18px;
+    color: darkcyan;
+}
+
+.upd-container #upd-1 input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.upd-container #upd-1 button{
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    width: 60px;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+
+.upd-container #upd-1 button:hover{
+    cursor: pointer;
+    background: #0055ff;
+}
+
+.upd-container #upd-1{
+      padding: 18px 10px;
+      border-bottom: 1px solid rgb(184, 179, 179);
+
+    
+}.upd-container #upd-2{
+    margin-top: 10px;
+}
+
+.upd-container #upd-2 form input{
+    margin-top: 5px;
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    color: darkcyan ;
+}
+
+.upd-container #upd-2 form input:focus{
+    outline: none;
+}
+
+.upd-container h3{
+    margin-top: -20px;
+    padding: 10px;
+}
+
+.upd-container #upd-2 form{
+    margin-top: -30px;
+    padding: 10px;
+}
+
+.upd-container #upd-2 button{
+    padding: 10px;
+    width: 100%;
+    height: 30px;
+    margin-top: 10px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.upd-container #upd-2 button:hover{
+    background: rgb(242, 186, 81);
+}
+
+.home-btn{
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    width: 60px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+
+/* mobile */
+@media (max-width: 575.98px) {
+
+.upd-container{
+    width: 95%;
+    height: auto;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 80px;
+    }
+
+.upd-container #upd-1 input{
+    width: 100%;
+}
+
+.upd-container #upd-1 button{
+    margin-top: 5px;
+    width: 100%;
+    margin-left: 1px;
+    height:40px;
+}
+
+.upd-container #upd-2 button{
+    height: 40px;
+    margin-bottom: 20px
+}
+
+
+}

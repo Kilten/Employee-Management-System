@@ -1,0 +1,146 @@
+
+.all-emp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.all-emp-header h2 {
+  margin: 0;
+}
+
+.all-emp-header div {
+  background-color: white;
+  color: blue;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.emp-details {
+  width: 100%;
+  max-width: 1540px;
+  min-height: 550px;
+  box-sizing: border-box;
+  background-color: white;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.emp-table-header,
+.emp-data {
+  display: grid;
+  grid-template-columns:
+    0.5fr 1fr 1.4fr 1fr 1.1fr 0.8fr 0.8fr;
+  align-items: center;
+  gap: 15px;
+  min-width: 900px;
+}
+
+.emp-table-header {
+  background-color: lightblue;
+  color: blue;
+  border-radius: 10px;
+  padding: 12px 10px;
+}
+
+.emp-table-header h3,
+.emp-data h4 {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.emp-data {
+  padding: 18px 10px;
+  color: gray;
+  border-bottom: 1px solid #eee;
+}
+
+.emp-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.view-container{
+    position: relative;
+}
+
+.view-container button{
+    background-color: red;
+    width: 60px;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.emp-actions .edit{
+    color: green;
+    cursor: pointer;
+}
+
+.emp-actions .delete{
+    color: red;
+    cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+  .emp-details {
+    width: 95%;
+    margin-top: 10px;
+    padding: 10px;
+    min-height: 70vh;
+    border-radius: 6px;
+  }
+
+  .emp-table-header,
+  .emp-data {
+    min-width: 850px;
+    gap: 10px;
+    grid-template-columns:
+      0.5fr 1fr 1.4fr 1fr 1.1fr 0.8fr 0.8fr;
+  }
+
+  .emp-table-header {
+    padding: 10px 8px;
+  }
+
+  .emp-table-header h3 {
+    font-size: 12px;
+  }
+
+  .emp-data {
+    padding: 14px 8px;
+  }
+
+  .emp-data h4 {
+    font-size: 11px;
+  }
+
+  .emp-actions {
+    gap: 8px;
+  }
+
+  .all-emp-header{
+    margin-top: 90px;
+  }
+
+  .view-container button{
+    margin-top: 620px;
+    margin-left: 150px;
+  }
+
+}

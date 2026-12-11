@@ -1,0 +1,130 @@
+.search-emp{
+    width: 700px;
+    height: 230px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 400px;
+    margin-top: 100px;
+    display: block;
+}
+
+.search-emp .bi{
+    color: red;
+    margin-left: 10px;
+}
+
+.search-emp p{
+    color: gray;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.search-emp input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 1px solid gray;
+    font-size: 18px;
+    color: darkcyan;
+}
+
+.search-emp input:focus{
+    outline: none;
+}
+
+.search-emp button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: blue;
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.search-emp button:hover{
+    background-color: #0055ff;
+}
+
+
+.del-emp-details{
+    width: 500px;
+    height: 400px;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    margin-left: 500px;
+    margin-top: 50px;
+    display: none;
+}
+
+.del-emp-details .bi{
+    color: red;
+    font-size: 30px;
+}
+
+.del-emp-details p{
+    color: gray;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.del-emp-details div{
+    width: 80%;
+    height: 30%;
+    background: red;
+    opacity: 0.7;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+.del-emp-details div h4{
+    margin-top: 10px;
+}
+
+.del-emp-details button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 40px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.del-emp-details .cancel-btn{
+    background: blue;
+    margin-right: 100px;
+}
+
+.del-emp-details .delete-btn{
+    background: red;
+    
+}
+
+
+/* mobile */
+@media (max-width: 575.98px) {
+    .search-emp{
+        margin-left: 10px;
+        width: 95%;
+        margin-top: 150px;
+    }
+
+    .del-emp-details{
+        margin-left: 10px;
+        width: 95%;
+        margin-top: 90px;
+    }
+
+    .home-btn{
+        margin-top: 110px;
+    }
+}
